@@ -14,7 +14,7 @@ A console app for recording and summarising personal expenses, written in Java t
 
 Out of scope for now: editing, budgets, multiple users, database, web API.
 
-## Tech stack (proposed)
+## Tech stack
 
 | Choice | Why |
 |---|---|
@@ -41,13 +41,13 @@ CsvExpenseRepository     reads and writes expenses.csv
 - Only the menu touches the console, so the service can be tested without typing input.
 - The service depends on the interface, so tests can use an in-memory repository, and a database can replace the CSV later.
 
-## Open decisions
+## Decisions
 
-| Question | Proposal |
+| Question | Decision |
 |---|---|
-| Interactive menu, or commands such as `add 250 food`? | Menu |
-| Fixed categories (`enum`) or free text? | `enum` |
-| What happens to commas and quotes in a note? | Decide at milestone 4 |
+| Interactive menu, or commands such as `add 250 food`? | Interactive menu |
+| Fixed categories (`enum`) or free text? | `enum`: readable, and a mistyped category in code fails at compile time. A new category needs a code change |
+| What happens to commas and quotes in a note? | Open, decide at milestone 4 |
 
 ## Milestones
 
