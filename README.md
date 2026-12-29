@@ -54,7 +54,7 @@ CsvExpenseRepository     reads and writes expenses.csv
 Each one fits in a 40-minute build block.
 
 - [x] 1. Maven project that builds, runs and passes one test
-- [ ] 2. `Expense` record and `Category`, with validation tests
+- [x] 2. `Expense` record and `Category`, with validation tests
 - [ ] 3. In-memory repository and service: add, list, delete
 - [ ] 4. CSV repository: save and load, including a missing file
 - [ ] 5. Console menu, including bad input
