@@ -2,7 +2,7 @@
 
 A console app for recording and summarising personal expenses, written in Java to practise collections, file storage and clean class design.
 
-**Status:** design draft, no code yet.
+**Status:** design draft, Started code
 
 ## Features (first version)
 
@@ -53,7 +53,7 @@ CsvExpenseRepository     reads and writes expenses.csv
 
 Each one fits in a 40-minute build block.
 
-- [ ] 1. Maven project that builds, runs and passes one test
+- [x] 1. Maven project that builds, runs and passes one test
 - [ ] 2. `Expense` record and `Category`, with validation tests
 - [ ] 3. In-memory repository and service: add, list, delete
 - [ ] 4. CSV repository: save and load, including a missing file
